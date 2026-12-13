@@ -791,5 +791,18 @@
   "الإرسال مغلق في هذه التفاعلية": "L’envoi est fermé dans cette discussion",
   "الإرسال مغلق في هذه التفاعلية.": "L’envoi est fermé dans cette discussion.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Les photos et vidéos ne peuvent pas être envoyées dans cette discussion.",
-  "نسخ ما لم يُرسل": "Copier ce qui n’a pas été envoyé"
+  "نسخ ما لم يُرسل": "Copier ce qui n’a pas été envoyé",
+  "مساعدة": "Aide",
+  "@rooms": {
+    "one": "{n} salon",
+    "many": "{n} de salons",
+    "other": "{n} salons"
+  },
+  "إحصاءات استخدام مجهولة": "Statistiques d'utilisation anonymes",
+  "أعداد بلا اسم ولا حساب تساعد على تحسين التطبيق": "Des décomptes sans nom ni compte, pour améliorer l'application",
+  "مجاني": "Gratuit",
+  "سهل": "Simple",
+  "مُيسَّر": "Accessible",
+  "مساق جزء عمّ": "Cours Juz’ ‘Amma",
+  "مساق الآداب والأخلاق": "Cours Bienséance et morale"
 }

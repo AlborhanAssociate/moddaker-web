@@ -784,5 +784,17 @@
   "الإرسال مغلق في هذه التفاعلية": "O envio está fechado nesta conversa",
   "الإرسال مغلق في هذه التفاعلية.": "O envio está fechado nesta conversa.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Não é possível enviar fotos e vídeos nesta conversa.",
-  "نسخ ما لم يُرسل": "Copiar o que não foi enviado"
+  "نسخ ما لم يُرسل": "Copiar o que não foi enviado",
+  "مساعدة": "Ajuda",
+  "@rooms": {
+    "one": "{n} sala",
+    "other": "{n} salas"
+  },
+  "إحصاءات استخدام مجهولة": "Estatísticas de uso anônimas",
+  "أعداد بلا اسم ولا حساب تساعد على تحسين التطبيق": "Contagens sem nome nem conta, para ajudar a melhorar o aplicativo",
+  "مجاني": "Gratuito",
+  "سهل": "Fácil",
+  "مُيسَّر": "Acessível",
+  "مساق جزء عمّ": "Curso de Juz' Amma",
+  "مساق الآداب والأخلاق": "Curso de Boas maneiras e moral"
 }

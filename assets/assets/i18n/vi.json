@@ -777,5 +777,14 @@
   "الإرسال مغلق في هذه التفاعلية": "Đã đóng việc gửi tin trong nhóm thảo luận này",
   "الإرسال مغلق في هذه التفاعلية.": "Đã đóng việc gửi tin trong nhóm thảo luận này.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Không thể gửi ảnh và video trong nhóm thảo luận này.",
-  "نسخ ما لم يُرسل": "Sao chép phần chưa gửi"
+  "نسخ ما لم يُرسل": "Sao chép phần chưa gửi",
+  "مساعدة": "Trợ giúp",
+  "@rooms": {
+    "other": "{n} phòng"
+  },
+  "مجاني": "Miễn phí",
+  "سهل": "Dễ dàng",
+  "مُيسَّر": "Thuận tiện",
+  "مساق جزء عمّ": "Khóa học Juz' Amma",
+  "مساق الآداب والأخلاق": "Khóa học Lễ nghi và Đạo đức"
 }

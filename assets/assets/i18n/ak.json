@@ -784,5 +784,12 @@
   "الإرسال مغلق في هذه التفاعلية": "Wɔato nkra soma mu wɔ saa nkɔmmɔ yi mu",
   "الإرسال مغلق في هذه التفاعلية.": "Wɔato nkra soma mu wɔ saa nkɔmmɔ yi mu.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Wontumi mfa mfonini ne video nsoma wɔ saa nkɔmmɔ yi mu.",
-  "نسخ ما لم يُرسل": "Kɔpi deɛ wɔamfa ankɔ no"
+  "نسخ ما لم يُرسل": "Kɔpi deɛ wɔamfa ankɔ no",
+  "مساعدة": "Mmoa",
+  "@rooms": {
+    "one": "dan {n}",
+    "other": "adan {n}"
+  },
+  "مساق جزء عمّ": "Juz' Amma adesua kwan",
+  "مساق الآداب والأخلاق": "Suban pa ne Abrabɔ adesua kwan"
 }

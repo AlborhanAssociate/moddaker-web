@@ -791,5 +791,16 @@
   "الإرسال مغلق في هذه التفاعلية": "L’invio è chiuso in questa chat",
   "الإرسال مغلق في هذه التفاعلية.": "L’invio è chiuso in questa chat.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "In questa chat non si possono inviare foto e video.",
-  "نسخ ما لم يُرسل": "Copia ciò che non è stato inviato"
+  "نسخ ما لم يُرسل": "Copia ciò che non è stato inviato",
+  "مساعدة": "Aiuto",
+  "@rooms": {
+    "one": "{n} stanza",
+    "many": "{n} stanze",
+    "other": "{n} stanze"
+  },
+  "مجاني": "Gratuito",
+  "سهل": "Facile",
+  "مُيسَّر": "Accessibile",
+  "مساق جزء عمّ": "Corso Juz' 'Amma",
+  "مساق الآداب والأخلاق": "Corso Buone maniere e morale"
 }
