@@ -122,5 +122,5 @@ location / {
 بالأمر أعلاه، ونسخ محتوى `build/web/` إلى هنا (مع إبقاء `Dockerfile` و`deploy/`
 و`README.md`)، ثم push إلى `main`.
 
-البناء الحالي من `AlborhanAssociate/moddakerApp` عند 0981a81 (الإصدار 1.1.0+9)،
+البناء الحالي من `AlborhanAssociate/moddakerApp` عند 73317f2 (الإصدار 1.1.0+9)،
 بـ `<base href="/">` للنشر على جذر الدومين.
