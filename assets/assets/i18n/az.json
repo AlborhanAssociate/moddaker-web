@@ -784,5 +784,15 @@
   "الإرسال مغلق في هذه التفاعلية": "Bu söhbətdə göndərmə bağlanıb",
   "الإرسال مغلق في هذه التفاعلية.": "Bu söhbətdə göndərmə bağlanıb.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Bu söhbətdə şəkil və video göndərmək olmaz.",
-  "نسخ ما لم يُرسل": "Göndərilməyəni kopyala"
+  "نسخ ما لم يُرسل": "Göndərilməyəni kopyala",
+  "مساعدة": "Kömək",
+  "@rooms": {
+    "one": "{n} otaq",
+    "other": "{n} otaq"
+  },
+  "مجاني": "Pulsuz",
+  "سهل": "Asan",
+  "مُيسَّر": "Rahat",
+  "مساق جزء عمّ": "Cüz Əmmə kursu",
+  "مساق الآداب والأخلاق": "Ədəb və əxlaq kursu"
 }

@@ -791,5 +791,16 @@
   "الإرسال مغلق في هذه التفاعلية": "Slanje je zatvoreno u ovom razgovoru",
   "الإرسال مغلق في هذه التفاعلية.": "Slanje je zatvoreno u ovom razgovoru.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "U ovom razgovoru ne mogu se slati slike i video snimci.",
-  "نسخ ما لم يُرسل": "Kopiraj neposlano"
+  "نسخ ما لم يُرسل": "Kopiraj neposlano",
+  "مساعدة": "Pomoć",
+  "@rooms": {
+    "one": "{n} soba",
+    "few": "{n} sobe",
+    "other": "{n} soba"
+  },
+  "مجاني": "Besplatno",
+  "سهل": "Lako",
+  "مُيسَّر": "Dostupno",
+  "مساق جزء عمّ": "Kurs Džuz Amme",
+  "مساق الآداب والأخلاق": "Kurs o lijepom ponašanju i moralu"
 }

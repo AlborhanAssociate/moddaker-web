@@ -791,5 +791,18 @@
   "الإرسال مغلق في هذه التفاعلية": "El envío está cerrado en este chat",
   "الإرسال مغلق في هذه التفاعلية.": "El envío está cerrado en este chat.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "En este chat no se pueden enviar fotos ni vídeos.",
-  "نسخ ما لم يُرسل": "Copiar lo no enviado"
+  "نسخ ما لم يُرسل": "Copiar lo no enviado",
+  "مساعدة": "Ayuda",
+  "@rooms": {
+    "one": "{n} sala",
+    "many": "{n} de salas",
+    "other": "{n} salas"
+  },
+  "إحصاءات استخدام مجهولة": "Estadísticas de uso anónimas",
+  "أعداد بلا اسم ولا حساب تساعد على تحسين التطبيق": "Recuentos sin nombre ni cuenta, para ayudar a mejorar la aplicación",
+  "مجاني": "Gratis",
+  "سهل": "Fácil",
+  "مُيسَّر": "Accesible",
+  "مساق جزء عمّ": "Curso de Yuz' Amma",
+  "مساق الآداب والأخلاق": "Curso de Modales y Moral"
 }

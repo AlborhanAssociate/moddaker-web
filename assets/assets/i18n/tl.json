@@ -784,5 +784,15 @@
   "الإرسال مغلق في هذه التفاعلية": "Sarado ang pagpapadala sa usapang ito",
   "الإرسال مغلق في هذه التفاعلية.": "Sarado ang pagpapadala sa usapang ito.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Hindi maaaring magpadala ng mga larawan at video sa usapang ito.",
-  "نسخ ما لم يُرسل": "Kopyahin ang hindi naipadala"
+  "نسخ ما لم يُرسل": "Kopyahin ang hindi naipadala",
+  "مساعدة": "Tulong",
+  "@rooms": {
+    "one": "{n} silid",
+    "other": "{n} silid"
+  },
+  "مجاني": "Libre",
+  "سهل": "Madali",
+  "مُيسَّر": "Abot-kamay",
+  "مساق جزء عمّ": "Kurso sa Juz' Amma",
+  "مساق الآداب والأخلاق": "Kurso sa Kagandahang-asal at Moralidad"
 }

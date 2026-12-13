@@ -784,5 +784,17 @@
   "الإرسال مغلق في هذه التفاعلية": "Das Senden ist in dieser Diskussion geschlossen",
   "الإرسال مغلق في هذه التفاعلية.": "Das Senden ist in dieser Diskussion geschlossen.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "In dieser Diskussion können keine Fotos und Videos gesendet werden.",
-  "نسخ ما لم يُرسل": "Nicht Gesendetes kopieren"
+  "نسخ ما لم يُرسل": "Nicht Gesendetes kopieren",
+  "مساعدة": "Hilfe",
+  "@rooms": {
+    "one": "{n} Raum",
+    "other": "{n} Räume"
+  },
+  "إحصاءات استخدام مجهولة": "Anonyme Nutzungsstatistik",
+  "أعداد بلا اسم ولا حساب تساعد على تحسين التطبيق": "Zählungen ohne Namen und Konto, um die App zu verbessern",
+  "مجاني": "Kostenlos",
+  "سهل": "Einfach",
+  "مُيسَّر": "Zugänglich",
+  "مساق جزء عمّ": "Kurs Dschuz' Amma",
+  "مساق الآداب والأخلاق": "Kurs Umgangsformen und Moral"
 }

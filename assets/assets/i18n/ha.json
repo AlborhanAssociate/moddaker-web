@@ -784,5 +784,12 @@
   "الإرسال مغلق في هذه التفاعلية": "An rufe aikawa a wannan tattaunawa",
   "الإرسال مغلق في هذه التفاعلية.": "An rufe aikawa a wannan tattaunawa.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Ba a iya aika hotuna da bidiyo a wannan tattaunawa.",
-  "نسخ ما لم يُرسل": "Kwafi abin da ba a aika ba"
+  "نسخ ما لم يُرسل": "Kwafi abin da ba a aika ba",
+  "مساعدة": "Taimako",
+  "@rooms": {
+    "one": "ɗaki {n}",
+    "other": "ɗakuna {n}"
+  },
+  "مساق جزء عمّ": "Kwas din Juz'u Amma",
+  "مساق الآداب والأخلاق": "Kwas din Ladabi da Halaye"
 }

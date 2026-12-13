@@ -784,5 +784,12 @@
   "الإرسال مغلق في هذه التفاعلية": "Mihidy ny fandefasana amin'ity resaka ity",
   "الإرسال مغلق في هذه التفاعلية.": "Mihidy ny fandefasana amin'ity resaka ity.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Tsy azo alefa ny sary sy horonan-tsary amin'ity resaka ity.",
-  "نسخ ما لم يُرسل": "Adikao izay tsy lasa"
+  "نسخ ما لم يُرسل": "Adikao izay tsy lasa",
+  "مساعدة": "Fanampiana",
+  "@rooms": {
+    "one": "efitra {n}",
+    "other": "efitra {n}"
+  },
+  "مساق جزء عمّ": "Fiofanana Juz' Amma",
+  "مساق الآداب والأخلاق": "Fiofanana momba ny Fahalalam-pomba sy ny Fitondran-tena"
 }

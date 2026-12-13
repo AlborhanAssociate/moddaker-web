@@ -784,5 +784,12 @@
   "الإرسال مغلق في هذه التفاعلية": "Haasaa kana keessatti erguun cufameera",
   "الإرسال مغلق في هذه التفاعلية.": "Haasaa kana keessatti erguun cufameera.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Haasaa kana keessatti suuraa fi viidiyoo erguun hin danda'amu.",
-  "نسخ ما لم يُرسل": "Kan hin ergamin garagalchaa"
+  "نسخ ما لم يُرسل": "Kan hin ergamin garagalchaa",
+  "مساعدة": "Gargaarsa",
+  "@rooms": {
+    "one": "kutaa {n}",
+    "other": "kutaalee {n}"
+  },
+  "مساق جزء عمّ": "Koorsii Juz' Amma",
+  "مساق الآداب والأخلاق": "Koorsii Naamusaa fi Amalaa"
 }

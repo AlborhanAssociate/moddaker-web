@@ -784,5 +784,17 @@
   "الإرسال مغلق في هذه التفاعلية": "Bu sohbette gönderim kapalı",
   "الإرسال مغلق في هذه التفاعلية.": "Bu sohbette gönderim kapalı.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Bu sohbette fotoğraf ve video gönderilemez.",
-  "نسخ ما لم يُرسل": "Gönderilmeyeni kopyala"
+  "نسخ ما لم يُرسل": "Gönderilmeyeni kopyala",
+  "مساعدة": "Yardım",
+  "@rooms": {
+    "one": "{n} oda",
+    "other": "{n} oda"
+  },
+  "إحصاءات استخدام مجهولة": "Anonim kullanım istatistikleri",
+  "أعداد بلا اسم ولا حساب تساعد على تحسين التطبيق": "Uygulamayı geliştirmeye yardımcı olan, isimsiz ve hesapsız sayımlar",
+  "مجاني": "Ücretsiz",
+  "سهل": "Kolay",
+  "مُيسَّر": "Erişilebilir",
+  "مساق جزء عمّ": "Amme Cüzü kursu",
+  "مساق الآداب والأخلاق": "Âdâb ve Ahlak kursu"
 }

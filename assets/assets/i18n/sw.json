@@ -784,5 +784,15 @@
   "الإرسال مغلق في هذه التفاعلية": "Kutuma kumefungwa katika mjadala huu",
   "الإرسال مغلق في هذه التفاعلية.": "Kutuma kumefungwa katika mjadala huu.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Picha na video haziwezi kutumwa katika mjadala huu.",
-  "نسخ ما لم يُرسل": "Nakili kisichotumwa"
+  "نسخ ما لم يُرسل": "Nakili kisichotumwa",
+  "مساعدة": "Msaada",
+  "@rooms": {
+    "one": "chumba {n}",
+    "other": "vyumba {n}"
+  },
+  "مجاني": "Bure",
+  "سهل": "Rahisi",
+  "مُيسَّر": "Nyepesi",
+  "مساق جزء عمّ": "Kozi ya Juzuu Amma",
+  "مساق الآداب والأخلاق": "Kozi ya Adabu na Maadili"
 }

@@ -777,5 +777,16 @@
   "الإرسال مغلق في هذه التفاعلية": "Pengiriman ditutup di diskusi ini",
   "الإرسال مغلق في هذه التفاعلية.": "Pengiriman ditutup di diskusi ini.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Foto dan video tidak dapat dikirim di diskusi ini.",
-  "نسخ ما لم يُرسل": "Salin yang belum terkirim"
+  "نسخ ما لم يُرسل": "Salin yang belum terkirim",
+  "مساعدة": "Bantuan",
+  "@rooms": {
+    "other": "{n} ruang"
+  },
+  "إحصاءات استخدام مجهولة": "Statistik penggunaan anonim",
+  "أعداد بلا اسم ولا حساب تساعد على تحسين التطبيق": "Hitungan tanpa nama atau akun, untuk membantu meningkatkan aplikasi",
+  "مجاني": "Gratis",
+  "سهل": "Mudah",
+  "مُيسَّر": "Terjangkau",
+  "مساق جزء عمّ": "Kursus Juz 'Amma",
+  "مساق الآداب والأخلاق": "Kursus Adab dan Akhlak"
 }

@@ -784,5 +784,15 @@
   "الإرسال مغلق في هذه التفاعلية": "Dërgimi është i mbyllur në këtë bisedë",
   "الإرسال مغلق في هذه التفاعلية.": "Dërgimi është i mbyllur në këtë bisedë.",
   "لا تُرسل الصور والمقاطع في هذه التفاعلية.": "Në këtë bisedë nuk mund të dërgohen foto dhe video.",
-  "نسخ ما لم يُرسل": "Kopjo atë që nuk u dërgua"
+  "نسخ ما لم يُرسل": "Kopjo atë që nuk u dërgua",
+  "مساعدة": "Ndihmë",
+  "@rooms": {
+    "one": "{n} dhomë",
+    "other": "{n} dhoma"
+  },
+  "مجاني": "Falas",
+  "سهل": "Lehtë",
+  "مُيسَّر": "I qasshëm",
+  "مساق جزء عمّ": "Kursi Xhuz Amma",
+  "مساق الآداب والأخلاق": "Kursi i Edukatës dhe Moralit"
 }
