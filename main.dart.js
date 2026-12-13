@@ -126585,7 +126585,7 @@ for(;;)switch(s){case 0:m=""+a
 s=b!=="ar"?3:5
 break
 case 3:s=6
-return A.f($.mr().AJ(A.eO("https://mozamelxsirag.github.io/moddaker-tafsir/"+b+"/"+m+".json",0,null)),$async$ET)
+return A.f($.mr().AJ(A.eO("https://alborhanassociate.github.io/moddaker-tafsir/"+b+"/"+m+".json",0,null)),$async$ET)
 case 6:o=d
 s=4
 break
@@ -139329,9 +139329,9 @@ A.b82.prototype={
 $2(a,b){return new A.a8o(b,null)},
 $S:875}
 A.a94.prototype={
-E(a){var s=null,r=A.aU(a,B.by,t.l).w,q=A.dJ(!1,s),p=$.v(),o=p.gj()?B.ag:B.p
+E(a){var s=null,r=Math.min(A.aU(a,B.by,t.l).w.a.a,480),q=A.dJ(!1,s),p=$.v(),o=p.gj()?B.ag:B.p
 p=p.gj()?B.d1:s
-return A.dB(A.mE(A.aT(A.cd("assets/svgs/splash_horizontal_logo.svg",p,B.ao,s,r.a.a*0.62),s,s),o,!0),q,t.u)}}
+return A.dB(A.mE(A.aT(A.cd("assets/svgs/splash_horizontal_logo.svg",p,B.ao,s,r*0.62),s,s),o,!0),q,t.u)}}
 A.a88.prototype={
 E(a){var s,r,q=this.c,p=q.glR(),o=p.c,n=o==null?null:o.d
 o=n.f.a7("ar")
